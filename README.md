@@ -1,1 +1,4 @@
-# GeneralizationCourseVar-LASI
+# Repository for "Improving generalizability of predictive models through course-related variables"
+This repository contains the code and tool presented in the paper "Improving generalizability of predictive models through course-related variables", published in Learning Analytics Summer Institute Spain 2025 (LASI Spain 2025) conference.
+
+This work was supported by Universidad Carlos III de Madrid (UC3M) through the Grants for the Research Activity of Young Doctors of the UC3M’s Own Research and Transfer Program (ASESOR-IA project). Moreover, it was supported by FEDER / Ministerio de Ciencia, Innovación y Universidades - Agencia Estatal de Investigación through the grant PID2023-146692OB-C31 (GENIE Learn project) funded by MICIU/AEI/10.13039/501100011033 and by ERDF/UE, by the UNESCO Chair of “Scalable Digital Education for All” at UC3M and by the grant RED2022-134284-T funded by MICIU/AEI/10.13039/501100011033.
